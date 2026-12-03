@@ -1,7 +1,0 @@
-* b3c3a85 (HEAD -> main, origin/main, origin/HEAD) Add remote file
-*   982bd14 Merge feature into main and resolve conflict
-|\  
-| * 3222071 (feature) Update hello.txt in feature branch
-* | 1a25908 Update hello.txt in main branch
-|/  
-* 6b88ed1 Initial commit
